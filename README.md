@@ -48,16 +48,13 @@ As of July 15, 2026, the latest staged project alterations include:
 
 ## Repository Layout
 
-- `project.godot` - Godot project configuration.
-- `home_screen/` - Home screen scenes, scripts, and UI resources.
-- `loading_screen/` - Loading panel and loading screen behavior.
-- `project_editor/` - Page layout, graph editing, print settings, and project workspace code.
-- `scene_editor/` - Scene editing, character editing, actor posing, runtime rigs, and scene resources.
-- `runtime_assets/` - Runtime asset manager and actor catalog resources.
-- `src/` - Shared utilities, feedback helpers, project resources, and common controls.
-- `theme/` - Shared styleboxes and theme resources.
-- `addons/` - Godot editor plugin code used by this project.
-- `third_party/` - Third-party assets used during development.
+- [GodotProject/](GodotProject/) contains the Godot project, app code, runtime resources, editor plugin, and validation scripts.
+- [Documentation/](Documentation/) contains the app privacy policy.
+- [Planning/](Planning/) contains the implementation plan.
+- [ArtSource/](ArtSource/) contains editable Krita and Blender files and their source textures.
+- [ReferenceAssets/](ReferenceAssets/) contains third-party references and unused interface graphics.
+- [Experiments/](Experiments/) contains prototype character-model assets.
+- [Backups/](Backups/) contains older revisions and working backups.
 
 ## Requirements
 
@@ -68,19 +65,19 @@ As of July 15, 2026, the latest staged project alterations include:
 ## Opening The Project
 
 1. Open Godot.
-2. Import or open this repository folder as a Godot project.
+2. Import [GodotProject/project.godot](GodotProject/project.godot) in the Godot Project Manager.
 3. Launch the configured main scene from `project.godot`.
 
 For a quick headless project load check:
 
 ```powershell
-godot --headless --path . --quit
+godot --headless --path GodotProject --quit
 ```
 
 For the runtime rig validation script:
 
 ```powershell
-godot --headless --path . --script res://scene_editor/character_poser/src/tests/runtime_rig_validation.gd
+godot --headless --path GodotProject --script res://scene_editor/character_poser/src/tests/runtime_rig_validation.gd
 ```
 
 ## Development Notes
@@ -103,7 +100,7 @@ The project owner remains responsible for the code that is kept in this reposito
 
 This repository is source-available for inspection, learning, private study, and non-commercial evaluation only. Commercial use, redistribution, sublicensing, public hosting of copies, and production use are reserved unless a separate written agreement says otherwise.
 
-The app privacy policy is available in [PRIVACY_POLICY.md](PRIVACY_POLICY.md).
+The app privacy policy is available in [Documentation/PRIVACY_POLICY.md](Documentation/PRIVACY_POLICY.md).
 
 Important boundaries:
 
@@ -116,7 +113,7 @@ If you want to use this code beyond the permissions in the license, contact the 
 
 ## Third-Party Material
 
-This project contains third-party assets under `third_party/` and an editor plugin under `addons/`. Review the original source and license terms for those materials before reusing them outside this project.
+Third-party reference assets are in [ReferenceAssets/ThirdParty/](ReferenceAssets/ThirdParty/). The Godot editor plugin is in [GodotProject/addons/](GodotProject/addons/). Review the original source and license terms for those materials before reusing them outside this project.
 
 ## Contributions
 
